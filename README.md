@@ -262,11 +262,11 @@ A SQLite forensics toolkit — WAL recovery, artifact classification, and timeli
 
 ### `> ACTIVITY`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake-dark.svg" width="100%" />
-</picture>
+<a href="https://seven7949.github.io/creative-lab/pixel-dunes/">
+<img alt="Pixel Dunes — generative dot-matrix scene (click to run it live)" src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/pixel-dunes/demo.gif" width="100%" />
+</a>
+
+<sub>↑ a live generative scene from my [Creative Lab](https://github.com/Seven7949/creative-lab) · the graph below is the real contribution data</sub>
 
 <br/>
 
