@@ -174,17 +174,17 @@ Which contact and friction parameters are actually recoverable from a robot's re
 
 <div align="center">
 
-<a href="https://github.com/Seven7949/WiFi-Sniffer-using-Scapy">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=WiFi-Sniffer-using-Scapy&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
+<a href="https://github.com/Seven7949/smart-retail-os">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=smart-retail-os&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
 </a>
-<a href="https://github.com/Seven7949/Steganography-Encoder-Decoder-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=Steganography-Encoder-Decoder-&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
+<a href="https://github.com/Seven7949/learning-rule-identifiability">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=learning-rule-identifiability&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
 </a>
-<a href="https://github.com/Seven7949/Simple-XOR-Cipher-Tool">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=Simple-XOR-Cipher-Tool&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
+<a href="https://github.com/Seven7949/sqlite-stuff">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=sqlite-stuff&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
 </a>
-<a href="https://github.com/Seven7949/CYBER_SECUIRTY-PROJECT-2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=CYBER_SECUIRTY-PROJECT-2&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
+<a href="https://github.com/Seven7949/MINE-CYBERSECURITY-PROJECT-1">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=MINE-CYBERSECURITY-PROJECT-1&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
 </a>
 
 </div>
