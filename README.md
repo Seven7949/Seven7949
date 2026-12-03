@@ -125,7 +125,7 @@ Hardware that runs the code. Sensors, microcontrollers, systems that touch the w
 *Interactive tech-art — algorithmic & fractal visuals, generative systems, pixel art.*
 
 <a href="https://seven7949.github.io/creative-lab/">
-<img src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/fractal-forge/preview.png" width="78%" />
+<img src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/fractal-forge/demo.gif" width="78%" />
 </a>
 
 **[▶ OPEN THE LIVE GALLERY](https://seven7949.github.io/creative-lab/)** &nbsp;·&nbsp; [source](https://github.com/Seven7949/creative-lab)
