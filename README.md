@@ -262,6 +262,29 @@ A SQLite forensics toolkit — WAL recovery, artifact classification, and timeli
 
 ### `> ACTIVITY`
 
+<a href="https://seven7949.github.io/creative-lab/pixel-dunes/">
+<img alt="Pixel Dunes — generative dot-matrix scene (click to run it live)" src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/pixel-dunes/demo.gif" width="100%" />
+</a>
+
+<sub>↑ a live generative scene from my [Creative Lab](https://github.com/Seven7949/creative-lab) · the graph below is the real contribution data</sub>
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Seven7949&show_icons=true&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-streak-stats.demolab.com/?user=Seven7949&theme=dark&background=0D1117&ring=FF1E1E&fire=FF1E1E&currStreakLabel=FF1E1E&hide_border=true" />
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seven7949&layout=compact&theme=dark&bg_color=0D1117&title_color=FF1E1E&text_color=FFFFFF&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Seven7949&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" />
+
+</div>
+
+---
+
 <div align="center">
 
 ### `> FIND ME`
