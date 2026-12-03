@@ -8,7 +8,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:FF1E1E&height=210&section=header&text=SEVEN&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=THINK%20•%20RESEARCH%20•%20BUILD%20•%20BREAK%20•%20REPEAT&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=FF1E1E&center=true&vCenter=true&width=600&lines=AI+%2F+ML+RESEARCH;ROBOTICS+%26+EMBEDDED+SYSTEMS;CYBERSECURITY;INTELLIGENT+SYSTEMS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=FF1E1E&center=true&vCenter=true&width=640&lines=AI+%2F+ML+RESEARCH;ROBOTICS+%26+EMBEDDED+SYSTEMS;CREATIVE+CODING+%26+TECH+ART;ALGORITHMIC+%26+GENERATIVE+VISUALS" />
 
 <br/><br/>
 
@@ -51,13 +51,13 @@
 
 ### `> WHO AM I?`
 
-A **learner, researcher and builder** working across **AI, robotics, cybersecurity and intelligent systems**.
+A **researcher, builder and creative coder** working across **AI, robotics, tech-art and intelligent systems**.
 
-I research AI topics, experiment with ML and emerging tech, and turn ideas into working prototypes — embedded systems and robotics on one side, AI-powered applications and security tools on the other.
+I research AI topics, experiment with ML and emerging tech, and turn ideas into working prototypes — embedded systems and robotics on one side, AI-powered applications and interactive tech-art on the other.
 
-What actually drives me is understanding how things work underneath: taking systems apart, questioning the assumptions holding them up, and rebuilding them better.
+What actually drives me is understanding how things work underneath: taking systems apart, questioning the assumptions holding them up, and rebuilding them into something you can *see*.
 
-Currently pursuing **Automation & Robotics**, while going wide across AI/ML, software engineering, embedded systems, cybersecurity and data science.
+Currently pursuing **Automation & Robotics**, while going wide across AI/ML, creative coding, software engineering, embedded systems and data science.
 
 I'm here to **learn in public**, experiment relentlessly, and build things that are actually useful.
 
@@ -93,10 +93,10 @@ Automation, control, contact dynamics, and the gap between simulation and the re
 </td>
 <td width="25%" align="center" valign="top">
 
-### 🔐
-**SECURITY**
+### 🎨
+**CREATIVE DEV**
 
-Crypto tools, packet analysis, steganography. Breaking things to learn how they hold.
+Algorithmic & fractal art, interactive shaders, projection mapping, pixel art. Code as a medium.
 
 </td>
 <td width="25%" align="center" valign="top">
@@ -172,22 +172,57 @@ Which contact and friction parameters are actually recoverable from a robot's re
 
 </div>
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Seven7949/WiFi-Sniffer-using-Scapy">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=WiFi-Sniffer-using-Scapy&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
-</a>
-<a href="https://github.com/Seven7949/Steganography-Encoder-Decoder-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=Steganography-Encoder-Decoder-&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
-</a>
-<a href="https://github.com/Seven7949/Simple-XOR-Cipher-Tool">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=Simple-XOR-Cipher-Tool&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
-</a>
-<a href="https://github.com/Seven7949/CYBER_SECUIRTY-PROJECT-2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Seven7949&repo=CYBER_SECUIRTY-PROJECT-2&theme=dark&bg_color=0D1117&title_color=FF1E1E&icon_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
-</a>
+#### [🛒 smart-retail-os](https://github.com/Seven7949/smart-retail-os)
 
-</div>
+AI retail OS for India's kirana stores — Hindi/English voice billing, festival-aware forecasting, and a tamper-proof bill ledger in Rust.
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FFD43B)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonaws&logoColor=FF9900)
+
+</td>
+<td width="50%" valign="top">
+
+#### [🧠 learning-rule-identifiability](https://github.com/Seven7949/learning-rule-identifiability)
+
+Can you tell which synaptic learning rule produced a neural recording? A full simulation + statistical-validation pipeline that says yes.
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FFD43B)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Research](https://img.shields.io/badge/reproducible-research-FF1E1E?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [🖥️ virtual-mac-desktop](https://github.com/Seven7949/virtual-mac-desktop)
+
+A full macOS-style desktop in the browser — window manager, Dock, Spotlight, Mission Control, and a set of working apps.
+
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Vite](https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=646CFF)
+
+</td>
+<td width="50%" valign="top">
+
+#### [🔎 sqlite-stuff](https://github.com/Seven7949/sqlite-stuff)
+
+A SQLite forensics toolkit — WAL recovery, artifact classification, and timeline reconstruction in Python + Rust.
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=FFD43B)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=white)
+![DFIR](https://img.shields.io/badge/DFIR-FF1E1E?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -211,7 +246,11 @@ Which contact and friction parameters are actually recoverable from a robot's re
 
 ### `> ACTIVITY`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Seven7949&bg_color=0D1117&color=FF1E1E&line=FF1E1E&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Seven7949/Seven7949/output/snake-dark.svg" width="100%" />
+</picture>
 
 <br/>
 
