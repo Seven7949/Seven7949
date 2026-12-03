@@ -124,15 +124,6 @@ Hardware that runs the code. Sensors, microcontrollers, systems that touch the w
 
 *Interactive tech-art — algorithmic & fractal visuals, generative systems, pixel art.*
 
-<a href="https://seven7949.github.io/creative-lab/">
-<img src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/fractal-forge/demo.gif" width="78%" />
-</a>
-
-**[▶ OPEN THE LIVE GALLERY](https://seven7949.github.io/creative-lab/)** &nbsp;·&nbsp; [source](https://github.com/Seven7949/creative-lab)
-
-</div>
-
----
 
 <div align="center">
 
@@ -260,7 +251,7 @@ A SQLite forensics toolkit — WAL recovery, artifact classification, and timeli
 
 <div align="center">
 
-### `> ACTIVITY`
+### `> ART`
 
 <a href="https://seven7949.github.io/creative-lab/pixel-dunes/">
 <img alt="Pixel Dunes — generative dot-matrix scene (click to run it live)" src="https://raw.githubusercontent.com/Seven7949/creative-lab/main/pixel-dunes/demo.gif" width="100%" />
